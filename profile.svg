@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184" role="img" aria-labelledby="title">
+  <title id="title">codename077 · Projects &amp; Notes</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.2">
+      <stop stop-color="#101e28"/>
+      <stop offset="1" stop-color="#123b42"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#87e7ce" opacity=".24"/>
+    </pattern>
+    <clipPath id="panel"><rect width="960" height="184" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="184" fill="url(#background)"/>
+    <rect x="462" width="498" height="184" fill="url(#grid)"/>
+    <g fill="none" stroke="#67d6bf" stroke-width="1.4">
+      <path opacity="0.28" d="M450 105 C530 122 563 34 639 71 S730 125 810 55 S918 -18 980 31"/>
+      <path opacity="0.31" d="M450 110 C530 128 563 44 639 76 S730 121 810 57 S918 -9 980 38"/>
+      <path opacity="0.34" d="M450 115 C530 134 563 54 639 81 S730 117 810 59 S918 0 980 45"/>
+      <path opacity="0.36" d="M450 120 C530 140 563 64 639 86 S730 113 810 61 S918 9 980 52"/>
+      <path opacity="0.39" d="M450 125 C530 146 563 74 639 91 S730 109 810 63 S918 18 980 59"/>
+      <path opacity="0.42" d="M450 130 C530 152 563 84 639 96 S730 105 810 65 S918 27 980 66"/>
+      <path opacity="0.45" d="M450 135 C530 158 563 94 639 101 S730 101 810 67 S918 36 980 73"/>
+      <path opacity="0.48" d="M450 140 C530 164 563 104 639 106 S730 97 810 69 S918 45 980 80"/>
+      <path opacity="0.50" d="M450 145 C530 170 563 114 639 111 S730 93 810 71 S918 54 980 87"/>
+      <path opacity="0.53" d="M450 150 C530 176 563 124 639 116 S730 89 810 73 S918 63 980 94"/>
+      <path opacity="0.56" d="M450 155 C530 182 563 134 639 121 S730 85 810 75 S918 72 980 101"/>
+      <path opacity="0.59" d="M450 160 C530 188 563 144 639 126 S730 81 810 77 S918 81 980 108"/>
+      <path opacity="0.62" d="M450 165 C530 194 563 154 639 131 S730 77 810 79 S918 90 980 115"/>
+      <path opacity="0.64" d="M450 170 C530 200 563 164 639 136 S730 73 810 81 S918 99 980 122"/>
+      <path opacity="0.67" d="M450 175 C530 206 563 174 639 141 S730 69 810 83 S918 108 980 129"/>
+      <path opacity="0.70" d="M450 180 C530 212 563 184 639 146 S730 65 810 85 S918 117 980 136"/>
+      <path opacity="0.73" d="M450 185 C530 218 563 194 639 151 S730 61 810 87 S918 126 980 143"/>
+      <path opacity="0.76" d="M450 190 C530 224 563 204 639 156 S730 57 810 89 S918 135 980 150"/>
+      <path opacity="0.78" d="M450 195 C530 230 563 214 639 161 S730 53 810 91 S918 144 980 157"/>
+      <path opacity="0.81" d="M450 200 C530 236 563 224 639 166 S730 49 810 93 S918 153 980 164"/>
+      <path opacity="0.84" d="M450 205 C530 242 563 234 639 171 S730 45 810 95 S918 162 980 171"/>
+    </g>
+    <path d="M450 155 C530 182 563 134 639 121 S730 85 810 75 S918 72 980 101" fill="none" stroke="#c6f495" stroke-width="2.5"/>
+    <g fill="#c6f495" stroke="#123b42" stroke-width="2.5">
+      <circle cx="639" cy="121" r="6"/>
+      <circle cx="810" cy="75" r="6"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="40" y="92" font-size="55" font-weight="700" letter-spacing="-1.8" fill="#f6f9f0">codename<tspan fill="#c6f495">077</tspan></text>
+      <text x="44" y="132" font-size="16" font-weight="600" letter-spacing="2.6" fill="#a6e5d8">PROJECTS &amp; NOTES</text>
+    </g>
+  </g>
+</svg>
